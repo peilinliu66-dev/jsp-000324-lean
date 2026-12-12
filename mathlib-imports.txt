@@ -108,6 +108,7 @@ Mathlib.Analysis.SpecialFunctions.Log.Basic
 Mathlib.Analysis.SpecialFunctions.Log.Summable
 Mathlib.Analysis.SpecialFunctions.Pow.Real
 Mathlib.Analysis.SpecificLimits.Basic
+Mathlib.Analysis.SpecificLimits.Normed
 Mathlib.Analysis.SumIntegralComparisons
 Mathlib.Basic.Finite.Prod
 Mathlib.Basic.Finite.Sigma
@@ -148,6 +149,7 @@ Mathlib.Data.Nat.Bitwise
 Mathlib.Data.Nat.Choose.Basic
 Mathlib.Data.Nat.Choose.Bounds
 Mathlib.Data.Nat.Choose.Dvd
+Mathlib.Data.Nat.Choose.Factorization
 Mathlib.Data.Nat.Choose.Lucas
 Mathlib.Data.Nat.Choose.Vandermonde
 Mathlib.Data.Nat.Factorization.Basic

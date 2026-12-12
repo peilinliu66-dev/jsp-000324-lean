@@ -1,6 +1,8 @@
 # JSP 324 · Erdős problem 393
 
-This Lean 4 proof establishes the divergence statement in
+This page documents Main.lean and Luca.lean. For the new proof of f(n) ∼ n, see [Asymptotic.lean](Asymptotic.lean) and the [top-level build guide](../README.md).
+
+The original Lean 4 proof establishes the divergence statement in
 [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/80b5e122847483703fb0590189ef3d101a9f1f76/FormalConjectures/ErdosProblems/393.lean).
 
 ```lean
@@ -12,11 +14,11 @@ is the minimum positive span of a finite set of distinct natural numbers with
 product n!, with both interval endpoints required to belong to the set.
 The definition uses the same infimum as Formal Conjectures, including the
 value 0 for n ≤ 1. The growth rate in the [original question](https://www.erdosproblems.com/393)
-remains outside this formalization. In particular, this does not establish f(n) ∼ n.
+is established in Asymptotic.lean.
 
 ## Contribution and attribution
 
-The sole proof contribution here is removing the abc hypothesis. In
+The contribution to Main.lean is removing the abc hypothesis. In
 [Main.lean](Main.lean), the complete proof term is
 
 ```lean
